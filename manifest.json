@@ -1,0 +1,8 @@
+{
+  "name": "SAPI Institucional",
+  "short_name": "SAPI",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#2563eb",
+  "theme_color": "#2563eb"
+}
